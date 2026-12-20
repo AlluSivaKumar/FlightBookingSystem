@@ -2,34 +2,15 @@ package FlightBookingSystem;
 
 public class Flight
 {
-    int flightId;
-    String flightNumber;
-    String airline;
-    String source;
-    String destination;
-    double price;
-    int availableSeats;
+    private int flightId;
+    private String flightNumber;
+    private String airline;
+    private String source;
+    private String destination;
+    private double price;
+    private int availableSeats;
 
-    // Constructor 1: No arguments
-
-    public Flight() {
-
-        System.out.println("Flight created");
-
-    }
-
-    // Constructor 2: Basic details
-
-    public Flight(int flightId, String flightNumber,
-                  String airline) {
-
-        this.flightId = flightId;
-        this.flightNumber = flightNumber;
-        this.airline = airline;
-
-    }
-
-    // Constructor 3: All details
+    // Parameterized Constructor
 
     public Flight(int flightId,
                   String flightNumber,
@@ -46,6 +27,66 @@ public class Flight
         this.destination = destination;
         this.price = price;
         this.availableSeats = availableSeats;
+
+    }
+
+    // Getters
+
+    public int getFlightId() {
+        return flightId;
+    }
+
+    public String getFlightNumber() {
+        return flightNumber;
+    }
+
+    public String getAirline() {
+        return airline;
+    }
+
+    public String getSource() {
+        return source;
+    }
+
+    public String getDestination() {
+        return destination;
+    }
+
+    public double getPrice() {
+        return price;
+    }
+
+    public int getAvailableSeats() {
+        return availableSeats;
+    }
+
+    // Setters
+
+    public void setPrice(double price) {
+
+        if (price > 0) {
+
+            this.price = price;
+
+        } else {
+
+            System.out.println("Invalid ticket price!");
+
+        }
+
+    }
+
+    public void setAvailableSeats(int availableSeats) {
+
+        if (availableSeats >= 0) {
+
+            this.availableSeats = availableSeats;
+
+        } else {
+
+            System.out.println("Invalid seat count!");
+
+        }
 
     }
 }
