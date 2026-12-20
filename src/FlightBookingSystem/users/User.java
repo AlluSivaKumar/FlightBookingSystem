@@ -1,12 +1,11 @@
+
 package FlightBookingSystem.users;
 
-public class User
-{
+public class User {
+
     private int userId;
     private String name;
     private String email;
-
-    // Parent constructor
 
     public User(int userId, String name, String email) {
 
@@ -15,8 +14,6 @@ public class User
         this.email = email;
 
     }
-
-    // Getters
 
     public int getUserId() {
         return userId;
@@ -30,8 +27,6 @@ public class User
         return email;
     }
 
-    // Common method
-
     public void displayUserDetails() {
 
         System.out.println("User ID: " + userId);
@@ -39,4 +34,13 @@ public class User
         System.out.println("Email: " + email);
 
     }
+
+    // Common parent method
+
+    public void performAction() {
+
+        System.out.println("User performing an action");
+
+    }
+
 }

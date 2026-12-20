@@ -1,4 +1,3 @@
-
 package FlightBookingSystem.users;
 
 public class Admin extends User {
@@ -9,15 +8,10 @@ public class Admin extends User {
 
     }
 
-    public void manageFlights() {
+    @Override
+    public void performAction() {
 
-        System.out.println("Admin can manage all flights.");
-
-    }
-
-    public void manageUsers() {
-
-        System.out.println("Admin can manage users.");
+        System.out.println("Admin can manage flights and users");
 
     }
 

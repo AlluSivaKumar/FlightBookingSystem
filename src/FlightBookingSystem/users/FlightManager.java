@@ -1,3 +1,4 @@
+
 package FlightBookingSystem.users;
 
 public class FlightManager extends User {
@@ -8,9 +9,10 @@ public class FlightManager extends User {
 
     }
 
-    public void updateFlightSchedule() {
+    @Override
+    public void performAction() {
 
-        System.out.println("Flight Manager can update schedules.");
+        System.out.println("Flight Manager can update flight schedules");
 
     }
 

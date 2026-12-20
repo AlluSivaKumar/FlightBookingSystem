@@ -1,4 +1,3 @@
-
 package FlightBookingSystem.users;
 
 public class Customer extends User {
@@ -9,9 +8,10 @@ public class Customer extends User {
 
     }
 
-    public void bookFlight() {
+    @Override
+    public void performAction() {
 
-        System.out.println("Customer can book flights.");
+        System.out.println("Customer can book flights");
 
     }
 
