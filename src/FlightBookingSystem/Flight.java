@@ -2,8 +2,6 @@ package FlightBookingSystem;
 
 public class Flight
 {
-    //FLIGHT PROPERTIES
-
     int flightId;
     String flightNumber;
     String airline;
@@ -12,7 +10,26 @@ public class Flight
     double price;
     int availableSeats;
 
-    // Parameterized constructor
+    // Constructor 1: No arguments
+
+    public Flight() {
+
+        System.out.println("Flight created");
+
+    }
+
+    // Constructor 2: Basic details
+
+    public Flight(int flightId, String flightNumber,
+                  String airline) {
+
+        this.flightId = flightId;
+        this.flightNumber = flightNumber;
+        this.airline = airline;
+
+    }
+
+    // Constructor 3: All details
 
     public Flight(int flightId,
                   String flightNumber,
