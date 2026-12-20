@@ -1,45 +1,70 @@
 package FlightBookingSystem;
 
-public class Main
-{
-    public static void main(String[] args)
-    {
-        Flight flight1 = new Flight(
+import FlightBookingSystem.users.*;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        // Customer object
+
+        Customer customer = new Customer(
                 101,
-                "AI202",
-                "Air India",
-                "Hyderabad",
-                "Delhi",
-                5500,
-                120
+                "Siva",
+                "siva@gmail.com"
         );
 
-        // Getting flight details
+        System.out.println("CUSTOMER DETAILS");
 
-        System.out.println("Flight ID: "
-                + flight1.getFlightId());
+        customer.displayUserDetails();
+        customer.bookFlight();
 
-        System.out.println("Flight Number: "
-                + flight1.getFlightNumber());
+        System.out.println("--------------------");
 
-        System.out.println("Airline: "
-                + flight1.getAirline());
+        // Admin object
 
-        System.out.println("Price: "
-                + flight1.getPrice());
+        Admin admin = new Admin(
+                102,
+                "Ramesh",
+                "admin@gmail.com"
+        );
 
-        // Updating ticket price
+        System.out.println("ADMIN DETAILS");
 
-        flight1.setPrice(6000);
+        admin.displayUserDetails();
+        admin.manageFlights();
+        admin.manageUsers();
 
-        System.out.println("Updated Price: "
-                + flight1.getPrice());
+        System.out.println("--------------------");
 
-        // Invalid price
+        // Flight Manager object
 
-        flight1.setPrice(-500);
+        FlightManager manager = new FlightManager(
+                103,
+                "Kiran",
+                "manager@gmail.com"
+        );
 
-        System.out.println("Final Price: "
-                + flight1.getPrice());
+        System.out.println("FLIGHT MANAGER DETAILS");
+
+        manager.displayUserDetails();
+        manager.updateFlightSchedule();
+
+        System.out.println("--------------------");
+
+        // Support Agent object
+
+        SupportAgent agent = new SupportAgent(
+                104,
+                "Rahul",
+                "support@gmail.com"
+        );
+
+        System.out.println("SUPPORT AGENT DETAILS");
+
+        agent.displayUserDetails();
+        agent.handleCustomerQueries();
+
     }
+
 }
